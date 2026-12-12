@@ -1,0 +1,9 @@
+noahs_ark
+noahs_ark.exe
+ark_save.txt
+ark_save.tmp
+*.o
+ark_save.bak
+
+test_simulation
+test_simulation.exe
